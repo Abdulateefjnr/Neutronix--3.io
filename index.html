@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="shortcut icon" href="assest/favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mukta:wght@200&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Pacifico&family=Roboto+Slab&display=swap" rel="stylesheet">
+    <title>Neutronix Project</title>
+</head>
+<body onload="header()">
+
+    <!-- SCROOL_TO -->
+    <div class="scroll-to" id="scrollto" onclick="topFunction()">
+        <span>&#8593;</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="assest/logo.png" alt="">
+        </a>
+
+        <div class="nav-bar" id="navbar">
+            <i class="menuClose"  onclick="hideMenu()">&times;</i>
+
+            <div class="nav-search nav-none">
+                <input type="search" placeholder="search">
+                <div class="nav-search-img"><img class="nav-small" src="assest/icons/search.png" alt=""></div>
+            </div>
+
+            <ul>
+                <li><a class="actives" href="index.html">home</a></li>
+                <li><a href="#arrivals" onclick="wclose()">new arrivals</a></li>
+                <li><a href="#features" onclick="wclose()">features</a></li>
+                <li><a href="#blog" onclick="wclose()">blog</a></li>
+                <li><a href="#contact" onclick="wclose()">contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-icons">
+            <div class="nav-icons-space">
+                <a href="#">
+                    <img src="assest/icons/cart.png" alt="">
+                    <span>4</span>
+
+                    
+                    <!-- CART_DROPDOWN -->
+                    <div class="cart-dropdown">
+                        <div class="cart-product">
+                            <div class="cart-details">
+                                <h4>
+                                    <a href="product.html">Wooden Chair</a>
+                                </h4>
+                                <span>1</span> 
+                                x $65.00
+                            </div>
+    
+                            <figure class="cart-large-img">
+                                <a class="large-img" href="#">
+                                    <img src="assest/collection/arrivals1.png" alt="">
+                                </a>
+                            </figure>
+                        </div>
+    
+                        <div class="cart-product">
+                            <div class="cart-details">
+                                <h4>
+                                    <a href="product.html">Single Armchair</a>
+                                </h4>
+                                <span>1</span> 
+                                x $80.00
+                            </div>
+    
+                            <figure class="cart-large-img">
+                                <a class="large-img" href="#">
+                                    <img src="assest/collection/arrivals2.png" alt="">
+                                </a>
+                            </figure>
+                        </div>
+    
+                        <div class="cart-product-price">
+                            <span>total</span>
+                            <span>145.00</span>
+                        </div>
+    
+                        <div class="cart-product-action">
+                            <a href="cart.html" class="btn-action">View Cart &rarr;</a>
+                            <a href="checkout.html" class="btn-action-2">Checkout &rarr;</a>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nav-icons-space no-search">
+                <a href="#">
+                    <img src="assest/icons/search.png" onclick="navserach()" alt="">
+                    <div id="navseracH" class="nav-search">
+                        <input type="search" placeholder="search">
+                        <div class="nav-search-img"><img src="assest/icons/search.png" alt=""></div>
+                    </div>
+                </a>
+            </div>
+            <div class="nav-icons-space">
+                <a href="#">
+                    <img src="assest/icons/heart.png" alt="">
+                    <span>2</span>
+
+                    <!-- CART_DROPDOWN -->
+                    <div class="cart-dropdown">
+                        <div class="cart-product">
+                            <div class="cart-details">
+                                <h4>
+                                    <a href="product.html">Wooden Armchair</a>
+                                </h4>
+                                <span>1</span> 
+                                x $40.00
+                            </div>
+    
+                            <figure class="cart-large-img">
+                                <a class="large-img" href="#">
+                                    <img src="assest/collection/arrivals3.png" alt="">
+                                </a>
+                            </figure>
+                        </div>
+    
+                        <div class="cart-product-price">
+                            <span>total</span>
+                            <span>$40.00</span>
+                        </div>
+    
+                        <div class="cart-product-action">
+                            <a href="cart.html" class="btn-action">View Cart &rarr;</a>
+                            <a href="checkout.html" class="btn-action-2">Checkout &rarr;</a>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <i class="menuOpen"  onclick="showMenu()">&#8801;</i>
+    </nav>
+
+    <main id="main">
+        <!-- HEADER -->
+        <section id="home" class="header" >
+            <img src="assest/slider/slider1.png" id="HeaderImg" alt="">
+            <div class="header-media">
+                <h2>
+                    <span>
+                        Sale 50% Off
+                    </span>
+                    <br>
+                        on Neutronix
+                </h2>
+                <p>The customer is very important, the customer will be followed by the customer. It is the result of mass production, not mass production not basketball.</p>
+                <div class="header-btn">
+                    <a href="#">add to cart &rarr;</a>
+                    <a href="#">more info! &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- POPULAR_PRODUCT -->
+        <section class="popular-product">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="popular-single-product">
+                            <div class="popular-single-inner-product m50">
+                                <img src="assest/populer-products/p1.png" alt="">
+                            </div>
+                            <h2>arm chair</h2>
+                            <div>
+                                <p> The best am arm chair wit a good quality color shapes which make good for sitting romms</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="popular-single-product">
+                            <div class="popular-single-inner-product">
+                                <div class="row">
+                                    <div class="col-sm-4">
+                                        <img src="assest/populer-products/p2.png" alt="">
+                                    </div>
+                                    <div class="col-sm-8">
+                                        <div class="popular-product-txt">
+                                            <h2>
+                                                Leatest Designed Stool and Chair
+                                            </h2>
+                                            <div>
+                                                <p>Leatest designed stool and chair, the stand are made with a good, strong, everlasting wood. which help to apply a good spray on it.</p>
+                                            </div>
+                                            <h4>Sales Start from <span>$99.00</span></h4>
+                                            <div class="popular-product-btn">
+                                                discover more
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="popular-single-product">
+                            <div class="popular-single-inner-product m50">
+                                <div class="popular-single-inner-product-img">
+                                    <img src="assest/populer-products/p3.png" alt="">
+                                </div>
+                            </div>
+                            <h2>hanging lamp</h2>
+                            <div>
+                                <p> The best am arm chair wit a good quality color shapes which make good for sitting romms</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SINGLE_NEW_ARRIVALS -->
+        <section class="single-new-arrivals" id="arrivals">
+            <div class="container">
+                <div class="text-headings">
+                    <h2>New Arrivals</h2>
+                </div>
+                <div class="row">
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals1.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="sale">
+                                    <span>sale</span>
+                                </div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">wooden chair</a></h4>
+                                <p>$65.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals2.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="sale sale-color">
+                                    <span>sale</span>
+                                </div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Single Armchair</a></h4>
+                                <p>$80.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals3.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Wooden Armchair</a></h4>
+                                <p>$40.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals4.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="sale">
+                                    <span>sale</span>
+                                </div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Stylish Chair</a></h4>
+                                <p>$915.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals5.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Modern Chair</a></h4>
+                                <p>$115.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals6.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="sale">
+                                    <span>sale</span>
+                                </div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Mapple Wood Dinning Table</a></h4>
+                                <p>$145.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals3.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="sale sale-color">
+                                    <span>sale</span>
+                                </div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Arm Chair</a></h4>
+                                <p>$100.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="single-arrivals-md-3">
+                        <div class="single-new-arrival">
+                            <div class="single-new-arrival-img">
+                                <img src="assest/collection/arrivals4.png" alt="">
+                                <div class="single-new-arrival-overlay"></div>
+                                <div class="single-cart">
+                                    <a href="#">add to cart &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="single-new-arrival-media">
+                                <h4><a href="#">Arm Chair</a></h4>
+                                <p>$100.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOFA_COLLECTIONS -->
+        <section class="sofa-collections">
+            <div class="container">
+                <div class="row">
+                    <div class="sofa-col">
+                        <div class="sofa-text">
+                            <h2>unlimited sofa collection</h2>
+                            <p>
+                                It is very important for the customer's to pay attention to the adipiscing process. 
+                                His repules, aid it a laborious excercise, therefore, no one will find it convenient 
+                                for the architect, or for he sake of comfort the troubles to be repulsed.
+                            </p>
+                            <div class="sofa-text-price">
+                                <h4>starting from <span>$ 199</span></h4>
+                            </div>
+                            <div class="sofa-btn">
+                                <a href="#">view more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- FEATURED_SECtION -->
+        <section class="featured-section" id="features">
+            <div class="container">
+                <div class="text-headings">
+                    <h2>Featured Products</h2>
+                </div>
+                <div class="row">
+                    <div class="featured-col-md-6">
+                        <div class="featured-col">
+                            <figure>
+                                <img src="assest/features/f1.jpg" alt="">
+                            </figure>
+                            <div class="featured-media">
+                                <div class="featured-star">
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span>&#9733;</span>
+
+                                    <i class="reviews">(45 reviews)</i>
+                                </div>
+                                <h4>Designed Sofa</h4>
+                                <span>$160.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-col-md-6">
+                        <div class="featured-col">
+                            <figure>
+                                <img src="assest/features/f2.jpg" alt="">
+                            </figure>
+                            <div class="featured-media">
+                                <div class="featured-star">
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span>&#9733;</span>
+                                    <span>&#9733;</span>
+
+                                    <i class="reviews">(15 reviews)</i>
+                                </div>
+                                <h4>Dinning Table</h4>
+                                <span>$240.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-col-md-6">
+                        <div class="featured-col">
+                            <figure>
+                                <img src="assest/features/f3.jpg" alt="">
+                            </figure>
+                            <div class="featured-media">
+                                <div class="featured-star">
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span class="f-c">&#9733;</span>
+                                    <span>&#9733;</span>
+                                    <span>&#9733;</span>
+
+                                    <i class="reviews">(32 reviews)</i>
+                                </div>
+                                <h4>Chair And Table</h4>
+                                <span>$140.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-col-md-6">
+                        <div class="featured-col">
+                            <figure>
+                                <img src="assest/features/f4.jpg" alt="">
+                            </figure>
+                            <div class="featured-media">
+                                <div class="featured-star">
+                                    <span class="f-c">&#9733;</span>
+                                    <span>&#9733;</span>
+                                    <span>&#9733;</span>
+                                    <span>&#9733;</span>
+                                    <span>&#9733;</span>
+
+                                    <i class="reviews">(5 reviews)</i>
+                                </div>
+                                <h4>Modern Arm Chair</h4>
+                                <span>$290.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--- BLOG_SECTION --->
+        <section class="blog-section" id="blog">
+            <div class="container">
+                <div class="text-headings">
+                    <h2>Featured Products</h2>
+                </div>
+                <div class="row">
+                    <div class="blog-section-col-ms-4">
+                        <div class="blog-section-col">
+                            <div class="blog-section-img">
+                                <img src="assest/blog/b1.jpg" alt="">
+                                <div class="blog-section-overlayer"></div>
+                            </div>
+
+                            <div class="blog-section-media">
+                                <h2>Why Brands are Looking at Local Language</h2>
+                                <h3>By Williams Smith / 18th March 2025</h3>
+                                <p>Beverly hills polo club offers a standout collection of 
+                                    modest wear options. blending timeless elegance with contemporary 
+                                    style. known for its classic yet modern approach. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-section-col-ms-4">
+                        <div class="blog-section-col">
+                            <div class="blog-section-img">
+                                <img src="assest/blog/b2.jpg" alt="">
+                                <div class="blog-section-overlayer"></div>
+                            </div>
+                            <div class="blog-section-media">
+                                <h2>Why Brands are Looking at Local Language</h2>
+                                <h3>By John Stones / 18th March 2025</h3>
+                                <p>Beverly hills polo club offers a standout collection of 
+                                    modest wear options. blending timeless elegance with contemporary 
+                                    style. known for its classic yet modern approach. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-section-col-ms-4">
+                        <div class="blog-section-col">
+                            <div class="blog-section-img">
+                                <img src="assest/blog/b3.jpg" alt="">
+                                <div class="blog-section-overlayer"></div>
+                            </div>
+                            <div class="blog-section-media">
+                                <h2>Why Brands are Looking at Local Language</h2>
+                                <h3>By John Norby / 18th March 2025</h3>
+                                <p>Beverly hills polo club offers a standout collection of 
+                                    modest wear options. blending timeless elegance with contemporary 
+                                    style. known for its classic yet modern approach. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BRANDS_SECTION -->
+        <section class="brand-section">
+            <div class="container">
+                <div class="row">
+                    <div class="brand-row">
+                        <div class="brand-section-sm-4">
+                            <img src="assest/clients/c1.png" alt="">
+                        </div>
+                        <div class="brand-section-sm-4">
+                            <img src="assest/clients/c2.png" alt="">
+                        </div>
+                        <div class="brand-section-sm-4">
+                            <img src="assest/clients/c3.png" alt="">
+                        </div>
+                        <div class="brand-section-sm-4">
+                            <img src="assest/clients/c4.png" alt="">
+                        </div>
+                        <div class="brand-section-sm-4">
+                            <img src="assest/clients/c5.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+    </main>
+
+    <!--- FOOTER --->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="footer-left">
+                    <a href="" class="footer-logo">
+                        <img src="assest/logo.png" alt="">
+                    </a>
+                    <p>Our materials are made of 100% natural materials and can be customized 
+                    with your favorite pcitures and text for the perfect gift or casual accessory.
+                    </p>
+                    <div class="foot-payment">
+                        <h4>Payment Method:</h4>
+                        <img src="assest/payments.png" alt="">
+                    </div>
+                </div>
+                <ul class="footer-right">
+                    <li>
+                        <h2>Get in Touch</h2>
+                        <ul class="box">
+                            <li>Do you have any questions or suggestions? </li>
+                            <li class="l-bold">ourservices@trekstack.com</li>
+                            <li>Do you need assistance? Give us a call. </li>
+                            <li class="l-bold">+00 111 222 3333</li>
+                        </ul>
+                    </li>
+                    <li class="feature">
+                        <h2>Collections</h2>
+                        <ul class="box">
+                            <li><a href="#">Wooden Chair</a></li>
+                            <li><a href="#">Royal Cloth Sofa</a></li>
+                            <li><a href="#">Accent Chair</a></li>
+                            <li><a href="#">Bed</a></li>
+                            <li><a href="#">Hanging Lamp</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h2>MY ACCOUNT</h2>
+                        <ul class="box">
+                            <li><a href="#">sign in</a></li>
+                            <li><a href="#">view cart</a></li>
+                            <li><a href="#">my wishlist</a></li>
+                            <li><a href="#">track my order</a></li>
+                            <li><a href="#">help</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>All right reserved by &copy;TREK STACK 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="Js/js.js"></script>
+</body>
+</html>
